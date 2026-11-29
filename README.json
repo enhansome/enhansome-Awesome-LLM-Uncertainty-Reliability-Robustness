@@ -18,10 +18,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-11-25T01:37:26Z",
-                "open_issues": 372,
+                "open_issues": 378,
                 "owner": "openai",
                 "repo": "openai-cookbook",
-                "stars": 77542,
+                "stars": 77553,
                 "topics": [
                   "chatgpt",
                   "gpt-4",
@@ -51,10 +51,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-04-14T15:29:57Z",
-                "open_issues": 355,
+                "open_issues": 356,
                 "owner": "openai",
                 "repo": "evals",
-                "stars": 19817,
+                "stars": 19820,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:21:21.016Z"
@@ -147,7 +147,7 @@
                 "open_issues": 86,
                 "owner": "AlibabaResearch",
                 "repo": "DAMO-ConvAI",
-                "stars": 1628,
+                "stars": 1627,
                 "topics": [
                   "conversational-ai",
                   "deep-learning",
@@ -173,7 +173,7 @@
                 "open_issues": 8,
                 "owner": "MLGroupJLU",
                 "repo": "LLM-eval-survey",
-                "stars": 1617,
+                "stars": 1618,
                 "topics": [
                   "benchmark",
                   "evaluation",
@@ -276,7 +276,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-01T01:33:19Z",
-                "open_issues": 131,
+                "open_issues": 132,
                 "owner": "stanford-crfm",
                 "repo": "helm",
                 "stars": 2980,
@@ -2058,7 +2058,7 @@
                     "open_issues": 10,
                     "owner": "madaan",
                     "repo": "self-refine",
-                    "stars": 856,
+                    "stars": 857,
                     "topics": [
                       "chatgpt",
                       "few-shot-learning",
@@ -2321,7 +2321,7 @@
                     "open_issues": 0,
                     "owner": "wuyoscar",
                     "repo": "Internal-Safety-Collapse",
-                    "stars": 2485,
+                    "stars": 2433,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -2417,7 +2417,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:04:45.537Z",
+    "last_updated": "2026-11-29T00:45:04.064Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome-LLM-Robustness: a curated list of Uncertainty, Reliability and Robustness in Large Language Models",
