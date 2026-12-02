@@ -17,11 +17,11 @@
                 "id": 468576060,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-12-01T06:36:35Z",
-                "open_issues": 382,
+                "last_commit": "2026-12-01T19:19:23Z",
+                "open_issues": 380,
                 "owner": "openai",
                 "repo": "openai-cookbook",
-                "stars": 77583,
+                "stars": 77605,
                 "topics": [
                   "chatgpt",
                   "gpt-4",
@@ -54,7 +54,7 @@
                 "open_issues": 357,
                 "owner": "openai",
                 "repo": "evals",
-                "stars": 19822,
+                "stars": 19826,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:21:21.016Z"
@@ -118,7 +118,7 @@
                 "open_issues": 1,
                 "owner": "mohsenhariri",
                 "repo": "scorio",
-                "stars": 33,
+                "stars": 32,
                 "topics": [
                   "bayesian",
                   "bayesian-inference",
@@ -147,7 +147,7 @@
                 "open_issues": 86,
                 "owner": "AlibabaResearch",
                 "repo": "DAMO-ConvAI",
-                "stars": 1626,
+                "stars": 1627,
                 "topics": [
                   "conversational-ai",
                   "deep-learning",
@@ -173,7 +173,7 @@
                 "open_issues": 9,
                 "owner": "MLGroupJLU",
                 "repo": "LLM-eval-survey",
-                "stars": 1618,
+                "stars": 1619,
                 "topics": [
                   "benchmark",
                   "evaluation",
@@ -222,7 +222,7 @@
                 "open_issues": 16,
                 "owner": "Mooler0410",
                 "repo": "LLMsPracticalGuide",
-                "stars": 10216,
+                "stars": 10217,
                 "topics": [
                   "large-language-models",
                   "natural-language-processing",
@@ -279,7 +279,7 @@
                 "open_issues": 133,
                 "owner": "stanford-crfm",
                 "repo": "helm",
-                "stars": 2980,
+                "stars": 2981,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:21:21.016Z"
@@ -394,7 +394,7 @@
                 "open_issues": 11,
                 "owner": "marcotcr",
                 "repo": "checklist",
-                "stars": 2053,
+                "stars": 2052,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:21:21.016Z"
@@ -1177,7 +1177,7 @@
                     "open_issues": 0,
                     "owner": "EdinburghNLP",
                     "repo": "awesome-hallucination-detection",
-                    "stars": 1140,
+                    "stars": 1141,
                     "topics": [
                       "hallucinations",
                       "llms",
@@ -1235,7 +1235,7 @@
                     "open_issues": 0,
                     "owner": "OpenBMB",
                     "repo": "SPARK",
-                    "stars": 10,
+                    "stars": 11,
                     "topics": []
                   },
                   "first_seen": "2026-10-24T21:43:17.431Z"
@@ -1480,7 +1480,7 @@
                     "open_issues": 6,
                     "owner": "likenneth",
                     "repo": "honest_llama",
-                    "stars": 587,
+                    "stars": 589,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -1596,7 +1596,7 @@
                     "open_issues": 5,
                     "owner": "ysymyth",
                     "repo": "ReAct",
-                    "stars": 4298,
+                    "stars": 4300,
                     "topics": [
                       "decision-making",
                       "large-language-models",
@@ -1623,7 +1623,7 @@
                     "open_issues": 10,
                     "owner": "microsoft",
                     "repo": "CodeT",
-                    "stars": 678,
+                    "stars": 679,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -1889,7 +1889,7 @@
                     "open_issues": 11,
                     "owner": "amazon-science",
                     "repo": "auto-cot",
-                    "stars": 2056,
+                    "stars": 2055,
                     "topics": [
                       "chain-of-thought",
                       "gpt-3",
@@ -2058,7 +2058,7 @@
                     "open_issues": 10,
                     "owner": "madaan",
                     "repo": "self-refine",
-                    "stars": 856,
+                    "stars": 857,
                     "topics": [
                       "chatgpt",
                       "few-shot-learning",
@@ -2123,7 +2123,7 @@
                     "open_issues": 13,
                     "owner": "yizhongw",
                     "repo": "self-instruct",
-                    "stars": 4617,
+                    "stars": 4618,
                     "topics": [
                       "general-purpose-model",
                       "instruction-tuning",
@@ -2321,7 +2321,7 @@
                     "open_issues": 0,
                     "owner": "wuyoscar",
                     "repo": "Internal-Safety-Collapse",
-                    "stars": 2523,
+                    "stars": 2517,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -2417,7 +2417,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:01:16.021Z",
+    "last_updated": "2026-12-02T15:42:06.791Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome-LLM-Robustness: a curated list of Uncertainty, Reliability and Robustness in Large Language Models",
@@ -2429,7 +2429,7 @@
       "open_issues": 6,
       "owner": "jxzhangjhu",
       "repo": "Awesome-LLM-Uncertainty-Reliability-Robustness",
-      "stars": 840,
+      "stars": 841,
       "topics": [
         "awesome-list",
         "calibration",
