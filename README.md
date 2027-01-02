@@ -1,9 +1,9 @@
 # Awesome-LLM-Uncertainty-Reliability-Robustness with stars
 
 \
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/hee9joon/Awesome-Diffusion-Models) ⭐ 12,386 | 🐛 32 | 🌐 HTML | 📅 2024-08-01
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/hee9joon/Awesome-Diffusion-Models) ⭐ 12,391 | 🐛 32 | 🌐 HTML | 📅 2024-08-01
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Made With Love](https://img.shields.io/badge/Made%20With-Love-red.svg)](https://github.com/chetanraj/awesome-github-badges) ⭐ 164 | 🐛 3 | 📅 2026-09-27
+[![Made With Love](https://img.shields.io/badge/Made%20With-Love-red.svg)](https://github.com/chetanraj/awesome-github-badges) ⭐ 164 | 🐛 3 | 📅 2026-12-30
 
 This repository, called **UR2-LLMs** contains a collection of resources and papers on **Uncertainty**, **Reliability** and **Robustness** in **Large Language Models**.
 
@@ -105,7 +105,7 @@ nice blog -->
 
 **OpenAI's Cookbook on Techniques to Improve Reliability** \
 *OpenAI* \
-\[[Github](https://github.com/openai/openai-cookbook) ⭐ 77,605 | 🐛 380 | 🌐 Jupyter Notebook | 📅 2026-12-01] \
+\[[Github](https://github.com/openai/openai-cookbook) ⭐ 78,924 | 🐛 9 | 🌐 Python | 📅 2027-01-01] \
 18 Mar 2023
 
 **GPT/calibration tag** \
@@ -143,12 +143,12 @@ In this blog post, as a brief overview of our existing work, we motivate these c
 
 **GPT-4 Technical Report** \
 *OpenAI* \
-arXiv 2023. \[[Paper](https://cdn.openai.com/papers/gpt-4.pdf)]\[[Cookbook](https://github.com/openai/evals) ⭐ 19,826 | 🐛 357 | 🌐 Python | 📅 2026-04-14] \
+arXiv 2023. \[[Paper](https://cdn.openai.com/papers/gpt-4.pdf)]\[[Cookbook](https://github.com/openai/evals) ⭐ 20,054 | 🐛 382 | 🌐 Python | 📅 2026-12-22] \
 16 Mar 2023
 
 **GPT-4 System Card** \
 *OpenAI* \
-arXiv 2023. \[[Paper](https://cdn.openai.com/papers/gpt-4-system-card.pdf)] \[[Github](https://github.com/openai/evals) ⭐ 19,826 | 🐛 357 | 🌐 Python | 📅 2026-04-14]\
+arXiv 2023. \[[Paper](https://cdn.openai.com/papers/gpt-4-system-card.pdf)] \[[Github](https://github.com/openai/evals) ⭐ 20,054 | 🐛 382 | 🌐 Python | 📅 2026-12-22]\
 15 Mar 2023
 
 ## Tutorial
@@ -168,6 +168,17 @@ COLLING 2022. \[[Website](https://sites.google.com/view/uncertainty-nlp)]
 
 ## Evaluation & Survey
 
+**A Taxonomy of Epistemic Failure Modes in Large Language Models** \
+*Rolando Bosch* \
+Defines seven recurring failure modes in evidence handling, confidence, and instruction following, with examples from controlled LLM experiments. \
+Preprint 2026. \[[Paper](https://doi.org/10.5281/zenodo.19042468)] \
+15 Mar 2026
+
+**PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews** \
+*Dingjie Song, Zhiling Yan, Ziqian Zhang, Yuxuan Zhang, Lichao Sun* \
+arXiv 2026. \[[Paper](https://arxiv.org/abs/2610.21046)]\[[Github](https://github.com/OpenLAIR/PremiseCheck) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-12-09] \
+15 Oct 2026
+
 **AI data agent reliability tests** \
 *AI Analyst Lab, Shane Butler* \
 Logs, prompts and synthetic data showing fresh ChatGPT and Claude Code sessions choosing different metric definitions for the same data question. \
@@ -181,17 +192,17 @@ ICLR 2026. \[[Paper](https://arxiv.org/abs/2510.04265)]\[[Github](https://github
 
 **Wider and Deeper LLM Networks are Fairer LLM Evaluators** \
 *Xinghua Zhang, Bowen Yu, Haiyang Yu, Yangyu Lv, Tingwen Liu, Fei Huang, Hongbo Xu, Yongbin Li* \
-arXiv 2023. \[[Paper](https://aps.arxiv.org/abs/2308.01862)]\[[Github](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/WideDeep) ⭐ 1,627 | 🐛 86 | 🌐 Python | 📅 2026-10-19] \
+arXiv 2023. \[[Paper](https://aps.arxiv.org/abs/2308.01862)]\[[Github](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/WideDeep) ⭐ 1,630 | 🐛 87 | 🌐 Python | 📅 2026-10-19] \
 3 Aug 2023
 
 **A Survey on Evaluation of Large Language Models** \
 *Yupeng Chang, Xu Wang, Jindong Wang, Yuan Wu, Kaijie Zhu, Hao Chen, Linyi Yang, Xiaoyuan Yi, Cunxiang Wang, Yidong Wang, Wei Ye, Yue Zhang, Yi Chang, Philip S. Yu, Qiang Yang, Xing Xie* \
-Arxiv 2023. \[[Paper](https://arxiv.org/abs/2307.03109)]\[[Github](https://github.com/mlgroupjlu/llm-eval-survey) ⭐ 1,619 | 🐛 9 | 📅 2026-11-18] \
+Arxiv 2023. \[[Paper](https://arxiv.org/abs/2307.03109)]\[[Github](https://github.com/mlgroupjlu/llm-eval-survey) ⭐ 1,615 | 🐛 9 | 📅 2026-12-26] \
 6 Jul 2023
 
 **DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models** \
 *Boxin Wang, Weixin Chen, Hengzhi Pei, Chulin Xie, Mintong Kang, Chenhui Zhang, Chejian Xu, Zidi Xiong, Ritik Dutta, Rylan Schaeffer, Sang T. Truong, Simran Arora, Mantas Mazeika, Dan Hendrycks, Zinan Lin, Yu Cheng, Sanmi Koyejo, Dawn Song, Bo Li* \
-Arxiv, 2023. \[[Paper](https://arxiv.org/abs/2306.11698)] \[[Github](https://github.com/AI-secure/DecodingTrust/) ⭐ 321 | 🐛 15 | 🌐 Python | 📅 2024-09-16] \[[Website](https://decodingtrust.github.io/)] \
+Arxiv, 2023. \[[Paper](https://arxiv.org/abs/2306.11698)] \[[Github](https://github.com/AI-secure/DecodingTrust/) ⭐ 323 | 🐛 15 | 🌐 Python | 📅 2024-09-16] \[[Website](https://decodingtrust.github.io/)] \
 20 Jun 2023
 
 **In ChatGPT We Trust? Measuring and Characterizing the Reliability of ChatGPT** \
@@ -201,17 +212,17 @@ arXiv, 2023. \[[Paper](https://arxiv.org/abs/2304.08979)] \
 
 **Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond** \
 *Jingfeng Yang, Hongye Jin, Ruixiang Tang, Xiaotian Han, Qizhang Feng, Haoming Jiang, Bing Yin, Xia Hu* \
-arXiv 2023. \[[Paper](https://arxiv.org/abs/2304.13712)]\[[Github](https://github.com/mooler0410/llmspracticalguide) ⭐ 10,217 | 🐛 16 | 📅 2026-04-08] \
+arXiv 2023. \[[Paper](https://arxiv.org/abs/2304.13712)]\[[Github](https://github.com/mooler0410/llmspracticalguide) ⭐ 10,223 | 🐛 18 | 📅 2026-04-08] \
 27 Apr 2023
 
 **How Robust is GPT-3.5 to Predecessors? A Comprehensive Study on Language Understanding Tasks** \
 *Xuanting Chen, Junjie Ye, Can Zu, Nuo Xu, Rui Zheng, Minlong Peng, Jie Zhou, Tao Gui, Qi Zhang, Xuanjing Huang* \
-arXiv 2023. \[[Paper](https://arxiv.org/abs/2303.00293)]\[[Github](https://github.com/textflint/textflint) ⭐ 653 | 🐛 7 | 🌐 Python | 📅 2022-09-27] \
+arXiv 2023. \[[Paper](https://arxiv.org/abs/2303.00293)]\[[Github](https://github.com/textflint/textflint) ⭐ 652 | 🐛 7 | 🌐 Python | 📅 2022-09-27] \
 1 Mar 2023
 
 **Holistic Evaluation of Language Models** \
 *Percy Liang, Rishi Bommasani, Tony Lee, Dimitris Tsipras, Dilara Soylu, Michihiro Yasunaga, Yian Zhang, Deepak Narayanan, Yuhuai Wu, Ananya Kumar, Benjamin Newman, Binhang Yuan, Bobby Yan, Ce Zhang, Christian Cosgrove, Christopher D. Manning, Christopher Ré, Diana Acosta-Navas, Drew A. Hudson, Eric Zelikman, Esin Durmus, Faisal Ladhak, Frieda Rong, Hongyu Ren, Huaxiu Yao, Jue Wang, Keshav Santhanam, Laurel Orr, Lucia Zheng, Mert Yuksekgonul, Mirac Suzgun, Nathan Kim, Neel Guha, Niladri Chatterji, Omar Khattab, Peter Henderson, Qian Huang, Ryan Chi, Sang Michael Xie, Shibani Santurkar, Surya Ganguli, Tatsunori Hashimoto, Thomas Icard, Tianyi Zhang, Vishrav Chaudhary, William Wang, Xuechen Li, Yifan Mai, Yuhui Zhang, Yuta Koreeda* \
-arXiv 2022. \[[Paper](https://arxiv.org/abs/2211.09110)] \[[Website](https://crfm.stanford.edu/helm/latest/)] \[[Github](https://github.com/stanford-crfm/helm) ⭐ 2,981 | 🐛 133 | 🌐 Python | 📅 2026-09-01] \[[Blog](https://crfm.stanford.edu/2022/11/17/helm.html)] \
+arXiv 2022. \[[Paper](https://arxiv.org/abs/2211.09110)] \[[Website](https://crfm.stanford.edu/helm/latest/)] \[[Github](https://github.com/stanford-crfm/helm) ⭐ 3,005 | 🐛 160 | 🌐 Python | 📅 2026-09-01] \[[Blog](https://crfm.stanford.edu/2022/11/17/helm.html)] \
 16 Nov 2022
 
 **Prompting GPT-3 To Be Reliable** \
@@ -241,17 +252,17 @@ ACM Computing Survey, 2022. \[[Paper](https://dl.acm.org/doi/abs/10.1145/3485766
 
 **NL-Augmenter: A Framework for Task-Sensitive Natural Language Augmentation** \
 *Kaustubh D. Dhole, et al.* \
-ACL 2021. \[[Paper](https://arxiv.org/abs/2112.02721)]\[[Github](https://github.com/GEM-benchmark/NL-Augmenter) ⭐ 785 | 🐛 47 | 🌐 Python | 📅 2024-05-19] \
+ACL 2021. \[[Paper](https://arxiv.org/abs/2112.02721)]\[[Github](https://github.com/GEM-benchmark/NL-Augmenter) ⭐ 784 | 🐛 47 | 🌐 Python | 📅 2024-05-19] \
 6 Dec 2021
 
 **TextFlint: Unified Multilingual Robustness Evaluation Toolkit for Natural Language Processing** \
 *Tao Gui et al.* \
-arXiv 2021. \[[Paper](https://arxiv.org/abs/2103.11441)]\[[Github](https://github.com/textflint/textflint) ⭐ 653 | 🐛 7 | 🌐 Python | 📅 2022-09-27] \
+arXiv 2021. \[[Paper](https://arxiv.org/abs/2103.11441)]\[[Github](https://github.com/textflint/textflint) ⭐ 652 | 🐛 7 | 🌐 Python | 📅 2022-09-27] \
 21 Mar 2021
 
 **Robustness Gym: Unifying the NLP Evaluation Landscape** \
 *Karan Goel, Nazneen Rajani, Jesse Vig, Samson Tan, Jason Wu, Stephan Zheng, Caiming Xiong, Mohit Bansal, Christopher Ré* \
-ACL 2021. \[[Paper](https://arxiv.org/abs/2101.04840)] \[[Github](https://github.com/robustness-gym/robustness-gym) ⭐ 448 | 🐛 5 | 🌐 Python | 📅 2022-06-28] \
+ACL 2021. \[[Paper](https://arxiv.org/abs/2101.04840)] \[[Github](https://github.com/robustness-gym/robustness-gym) ⭐ 449 | 🐛 5 | 🌐 Python | 📅 2022-06-28] \
 13 Jan 2021
 
 **Beyond Accuracy: Behavioral Testing of NLP models with CheckList** \
@@ -262,6 +273,11 @@ ACL 2020. \[[Paper](https://arxiv.org/abs/2005.04118)]\[[Github](https://github.
 ## Uncertainty
 
 ### Uncertainty Estimation
+
+**Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care** \
+*Shreyas Rajesh, Kartik Sharma, Tonmoy Monsoor, Mehmet Yigit Turali, Richard Idro, Juliana Kayaga, Robert Sebunya, Tracy Tushabe Namata, Jessica Nichole Pasqua, Vwani Roychowdhury, Rajarshi Mazumder* \
+NeurIPS 2026. \[[Paper](https://arxiv.org/abs/2606.31036)] \[[Github](https://github.com/roychowdhuryresearch/Manana) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-11-14] \[[Project](https://roychowdhuryresearch.github.io/MANANA_Project_Page/)] \
+30 Jun 2026
 
 **Efficient Self-Evaluation for Diffusion Language Models via Sequence Regeneration** \
 *Linhao Zhong, Linyu Wu, Wen Wang, Yuling Xi, Chenchen Jing, Jiaheng Zhang, Hao Chen, Chunhua Shen* \
@@ -280,7 +296,7 @@ arXiv 2024. \[[Paper](https://arxiv.org/pdf/2406.11675)] \
 
 **Kernel Language Entropy: Fine-grained Uncertainty Quantification for LLMs from Semantic Similarities** \
 *Alexander Nikitin, Jannik Kossen, Yarin Gal, Pekka Marttinen* \
-NeurIPS 2024. \[[Paper](https://arxiv.org/pdf/2405.20003)] \[[Github](https://github.com/AlexanderVNikitin/kernel-language-entropy) ⭐ 37 | 🐛 0 | 🌐 Python | 📅 2024-12-17] \
+NeurIPS 2024. \[[Paper](https://arxiv.org/pdf/2405.20003)] \[[Github](https://github.com/AlexanderVNikitin/kernel-language-entropy) ⭐ 38 | 🐛 0 | 🌐 Python | 📅 2024-12-17] \
 30 May 2024
 
 **Uncertainty Estimation and Quantification for LLMs: A Simple Supervised Approach** \
@@ -370,7 +386,7 @@ arXiv 2022. \[[Paper](https://arxiv.org/abs/2209.06995)]\[[Github](https://githu
 
 **Fine-Tuning Language Models via Epistemic Neural Networks** \
 *Ian Osband, Seyed Mohammad Asghari, Benjamin Van Roy, Nat McAleese, John Aslanides, Geoffrey Irving* \
-arXiv 2022. \[[Paper](https://arxiv.org/abs/2211.01568)]\[[Github](https://github.com/deepmind/neural_testbed) ⭐ 192 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2026-11-10] \
+arXiv 2022. \[[Paper](https://arxiv.org/abs/2211.01568)]\[[Github](https://github.com/deepmind/neural_testbed) ⭐ 192 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-12-22] \
 3 Nov 2022
 
 **Uncertainty Quantification with Pre-trained Language Models: A Large-Scale Empirical Analysis** \
@@ -405,10 +421,15 @@ ICML 2018.  \[[Paper](https://proceedings.mlr.press/v80/ott18a.html)] \
 
 **Uncertainty Quantification for Language Models: A Suite of Black-Box, White-Box, LLM Judge, and Ensemble Scorers** \
 *Dylan Bouchard, Mohit Singh Chauhan* \
-arXiv 2025.  \[[Paper](https://arxiv.org/abs/2504.19254)]\[[GitHub](https://github.com/cvs-health/uqlm) ⭐ 1,214 | 🐛 26 | 🌐 Python | 📅 2026-11-08] \
+arXiv 2025.  \[[Paper](https://arxiv.org/abs/2504.19254)]\[[GitHub](https://github.com/cvs-health/uqlm) ⭐ 1,222 | 🐛 25 | 🌐 Python | 📅 2026-12-18] \
 April 2025
 
 ### Calibration
+
+**ConfidenceBench: Evaluating Confidence Calibration in Large Language Models** \
+*Matthew ffrench-Constant, Daniel Yang, Xinmeng Huang, Sanyam Kapoor* \
+EIML Workshop @ ICML 2026. \[[Paper](https://arxiv.org/abs/2607.20526)] \[[Code](https://github.com/mattffc/confidencebench) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-16] \[[Leaderboard](https://confidencebench.com)] \
+Jul 2026
 
 **Fabrication on absent fields: a pre-registered six-arm document-extraction bake-off** \
 *Velrim* \
@@ -492,7 +513,7 @@ EMNLP 2021. \[[Paper](https://arxiv.org/abs/2109.06352)] \
 
 **Calibrate Before Use: Improving Few-Shot Performance of Language Models** \
 *Tony Z. Zhao, Eric Wallace, Shi Feng, Dan Klein, Sameer Singh* \
-ICML 2021. \[[Paper](https://arxiv.org/abs/2102.09690)]\[[Github](https://github.com/tonyzhaozh/few-shot-learning) ⭐ 360 | 🐛 4 | 🌐 Python | 📅 2023-09-18 \
+ICML 2021. \[[Paper](https://arxiv.org/abs/2102.09690)]\[[Github](https://github.com/tonyzhaozh/few-shot-learning) ⭐ 359 | 🐛 4 | 🌐 Python | 📅 2023-09-18 \
 19 Feb 2021
 
 **How Can We Know When Language Models Know? On the Calibration of Language Models for Question Answering** \
@@ -554,6 +575,10 @@ AKBC 2021. \[[Paper](https://openreview.net/forum?id=SlDZ1o8FsJU)] \
 
 ### Confidence
 
+**Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in LLMs** \
+*Germans Savcisens, Branden Fitelson, Tina Eliassi-Rad* \
+arXiv 2026. \[[Paper](https://arxiv.org/abs/2612.12407)]\[[Github](https://github.com/carlomarxdk/argument-strength-at-scale) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-14]\[[Website](https://savcisens.com/argstr/)] \
+8 Dec 2026
 **The Confidence-Competence Gap in Large Language Models: A Cognitive Study** \
 *Aniket Kumar Singh, Suman Devkota, Bishal Lamichhane, Uttam Dhakal, Chandra Dhakal* \
 arXiv 2023. \[[Paper](https://arxiv.org/abs/2309.16145)] \
@@ -610,7 +635,7 @@ NeurIPS Workshop 2022. \[[Paper](https://arxiv.org/abs/2211.11798)] \
 
 **AfroLM: A Self-Active Learning-based Multilingual Pretrained Language Model for 23 African Languages** \
 *Bonaventure F. P. Dossou, Atnafu Lambebo Tonja, Oreen Yousuf, Salomey Osei, Abigail Oppong, Iyanuoluwa Shode, Oluwabusayo Olufunke Awoyomi, Chris Chinenye Emezue* \
-EMNLP 2022. \[[Paper](https://arxiv.org/abs/2211.03263)]\[[Github](https://github.com/bonaventuredossou/mlm_al) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2024-05-12] \
+EMNLP 2022. \[[Paper](https://arxiv.org/abs/2211.03263)]\[[Github](https://github.com/bonaventuredossou/mlm_al) ⭐ 26 | 🐛 0 | 🌐 Python | 📅 2024-05-12] \
 7 Nov 2022
 
 **Active Learning Helps Pretrained Models Learn the Intended Task** \
@@ -677,15 +702,15 @@ COLING 2020. \[[Paper](https://arxiv.org/abs/2012.02462)] \
 
 ### Hallucination
 
-> [awesome hallucination detection](https://github.com/EdinburghNLP/awesome-hallucination-detection) ⭐ 1,141 | 🐛 0 | 📅 2026-11-15
+> [awesome hallucination detection](https://github.com/EdinburghNLP/awesome-hallucination-detection) ⭐ 1,143 | 🐛 0 | 📅 2026-12-24
 
 **Cognometry v0: 8-Benchmark Cross-Validated Hallucination Detection in Production LLMs** \
 Introduces *cognometry* — the empirical measurement of cognitive states in LLMs. 9-signal pooled LR (text, entity, knowledge grounding, 4 response-novelty variants, NLI contradiction via DeBERTa-v3-base-mnli) cross-validated on 8 benchmarks (HaluEval QA/Dialog/Summ, TruthfulQA, HaluBench DROP/PubMedQA/FinanceBench/RAGTruth). AUC 0.998 on HaluEval-QA; two below-chance results (DROP, FinanceBench) declared as published failure modes in the weights module. \
-\[[Paper](https://doi.org/10.5281/zenodo.19703527)] \[[Code](https://github.com/fathom-lab/styxx) ⭐ 15 | 🐛 55 | 🌐 Python | 📅 2026-11-22] \[[Manifesto](https://fathom.darkflobi.com/cognometry)]
+\[[Paper](https://doi.org/10.5281/zenodo.19703527)] \[[Code](https://github.com/fathom-lab/styxx) ⭐ 15 | 🐛 50 | 🌐 Python | 📅 2026-12-30] \[[Manifesto](https://fathom.darkflobi.com/cognometry)]
 
 **SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation** \
 *Ruochang Li, Pengcheng Huang, Zhenghao Liu, Yukun Yan, Huiyuan Xie, Yu Gu, Ge Yu, Maosong Sun* \
-arXiv 2026. \[[Paper](https://arxiv.org/abs/2606.27786)]\[[Github](https://github.com/OpenBMB/SPARK) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-12-01] \
+arXiv 2026. \[[Paper](https://arxiv.org/abs/2606.27786)]\[[Github](https://github.com/OpenBMB/SPARK) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2026-12-01] \
 26 Jun 2026
 
 **DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness** \
@@ -700,12 +725,12 @@ ACL Findings 2026. \[[Paper](https://arxiv.org/abs/2512.19134)]\[[Github](https:
 
 **ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation** \
 *Pengcheng Huang, Zhenghao Liu, Yukun Yan, Haiyan Zhao, Xiaoyuan Yi, Hao Chen, Zhiyuan Liu, Maosong Sun, Tong Xiao, Ge Yu, Chenyan Xiong* \
-NeurIPS 2025. \[[Paper](https://arxiv.org/abs/2502.15543)]\[[Github](https://github.com/OpenBMB/ParamMute) ⭐ 64 | 🐛 0 | 🌐 Python | 📅 2026-11-19] \
+NeurIPS 2025. \[[Paper](https://arxiv.org/abs/2502.15543)]\[[Github](https://github.com/OpenBMB/ParamMute) ⭐ 66 | 🐛 0 | 🌐 Python | 📅 2026-12-19] \
 21 Feb 2025
 
 **HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models** \
 *Tianrui Guan\*, Fuxiao Liu\*, Xiyang Wu, Ruiqi Xian, Zongxia Li, Xiaoyu Liu, Xijun Wang, Lichang Chen, Furong Huang, Yaser Yacoob, Dinesh Manocha, Tianyi Zhou* \
-CVPR 2024. \[[Paper](https://arxiv.org/abs/2310.14566)]\[[Github](https://github.com/tianyi-lab/HallusionBench) ⭐ 346 | 🐛 4 | 🌐 Python | 📅 2025-10-14] \
+CVPR 2024. \[[Paper](https://arxiv.org/abs/2310.14566)]\[[Github](https://github.com/tianyi-lab/HallusionBench) ⭐ 348 | 🐛 4 | 🌐 Python | 📅 2025-10-14] \
 18 Mar 2024
 
 **SAC$`^3`$: Reliable Hallucination Detection in Black-Box Language Models via Semantic-aware Cross-check Consistency** \
@@ -715,12 +740,12 @@ EMNLP 2023. \[[Paper](https://arxiv.org/abs/2311.01740)]\[[Github](https://githu
 
 **Hallucination Leaderboard** \
 *Vectara* \
-\[[Link](https://github.com/vectara/hallucination-leaderboard) ⭐ 3,335 | 🐛 24 | 🌐 Python | 📅 2026-12-01] \
+\[[Link](https://github.com/vectara/hallucination-leaderboard) ⭐ 3,336 | 🐛 28 | 🌐 Python | 📅 2026-12-28] \
 2 Nov 2023
 
 **Beyond Factuality: A Comprehensive Evaluation of Large Language Models as Knowledge Generators** \
 *Liang Chen, Yang Deng, Yatao Bian, Zeyu Qin, Bingzhe Wu, Tat-Seng Chua, Kam-Fai Wong* \
-EMNLP 2023. \[[Paper](https://arxiv.org/abs/2310.07289)]\[[Github](https://github.com/ChanLiang/CONNER) ⭐ 33 | 🐛 0 | 🌐 Python | 📅 2024-01-22] \
+EMNLP 2023. \[[Paper](https://arxiv.org/abs/2310.07289)]\[[Github](https://github.com/ChanLiang/CONNER) ⭐ 32 | 🐛 0 | 🌐 Python | 📅 2024-01-22] \
 12 Oct 2023
 
 **Chain-of-Verification Reduces Hallucination in Large Language Models** \
@@ -760,7 +785,7 @@ arXiv 2023. \[[Paper](https://arxiv.org/abs/2305.11747)]
 
 **SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models** \
 *Potsawee Manakul, Adian Liusie, Mark J. F. Gales* \
-arXiv 2023. \[[Paper](https://arxiv.org/abs/2303.08896)] \[[Github](https://github.com/potsawee/selfcheckgpt) ⭐ 635 | 🐛 5 | 🌐 Python | 📅 2024-06-26] \
+arXiv 2023. \[[Paper](https://arxiv.org/abs/2303.08896)] \[[Github](https://github.com/potsawee/selfcheckgpt) ⭐ 633 | 🐛 5 | 🌐 Python | 📅 2024-06-26] \
 8 Mar 2023
 
 **Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback** \
@@ -794,7 +819,7 @@ Introduces a mechanistic interpretability framework for tracing cross-modal info
 
 **TruthX: Alleviating Hallucinations by Editing Large Language Models in Truthful Space** \\
 *Shaolei Zhang, Tian Yu, Yang Feng* \
-arXiv 2024. \[[Paper](https://arxiv.org/abs/2402.17811)] \[[Github](https://github.com/ictnlp/TruthX) ⭐ 144 | 🐛 8 | 🌐 Python | 📅 2024-03-26] \
+arXiv 2024. \[[Paper](https://arxiv.org/abs/2402.17811)] \[[Github](https://github.com/ictnlp/TruthX) ⭐ 143 | 🐛 8 | 🌐 Python | 📅 2024-03-26] \
 27 Feb 2024
 
 **Inference-Time Intervention: Eliciting Truthful Answers from a Language Model** \\
@@ -809,7 +834,7 @@ arXiv 2023. \[[Paper](https://arxiv.org/abs/2304.13734)] \
 
 **TruthfulQA: Measuring How Models Mimic Human Falsehoods** \
 *Stephanie Lin, Jacob Hilton, Owain Evans* \
-ACL 2022. \[[Paper](https://arxiv.org/abs/2109.07958)] \[[Github](https://github.com/sylinrl/TruthfulQA) ⭐ 959 | 🐛 22 | 🌐 Jupyter Notebook | 📅 2025-01-16] \[[Blog](https://www.lesswrong.com/posts/PF58wEdztZFX2dSue/how-truthful-is-gpt-3-a-benchmark-for-language-models)] \
+ACL 2022. \[[Paper](https://arxiv.org/abs/2109.07958)] \[[Github](https://github.com/sylinrl/TruthfulQA) ⭐ 962 | 🐛 22 | 🌐 Jupyter Notebook | 📅 2025-01-16] \[[Blog](https://www.lesswrong.com/posts/PF58wEdztZFX2dSue/how-truthful-is-gpt-3-a-benchmark-for-language-models)] \
 8 Sep 2021
 
 **Truthful AI: Developing and governing AI that does not lie** \
@@ -823,6 +848,11 @@ NeurIPS 2022 ML Safety Workshop. \[[Paper](https://arxiv.org/abs/2211.05853)] \
 10 Nov 2022
 
 ### Reasoning
+
+**Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review** \
+*Zihan Chen, Di Mu* \
+arXiv 2026. \[[Paper](https://arxiv.org/abs/2612.32959)] \
+20 Dec 2026
 
 **REFINER: Reasoning Feedback on Intermediate Representations** \
 *Debjit Paul, Mete Ismayilzada, Maxime Peyrard, Beatriz Borges, Antoine Bosselut, Robert West, Boi Faltings* \
@@ -851,7 +881,7 @@ arXiv 2022. \[[Paper](https://arxiv.org/abs/2201.11903)] \
 
 **STaR: Self-Taught Reasoner Bootstrapping Reasoning With Reasoning.** \
 *Eric Zelikman, Yuhuai Wu, Noah D. Goodman* \
-NeurIPS 2022. \[[Paper](https://arxiv.org/abs/2203.14465)]\[[Github](https://github.com/ezelikman/STaR) ⭐ 238 | 🐛 1 | 🌐 Python | 📅 2023-02-21] \
+NeurIPS 2022. \[[Paper](https://arxiv.org/abs/2203.14465)]\[[Github](https://github.com/ezelikman/STaR) ⭐ 239 | 🐛 1 | 🌐 Python | 📅 2023-02-21] \
 28 Mar 2022
 
 **The Unreliability of Explanations in Few-shot Prompting for Textual Reasoning** \
@@ -866,7 +896,7 @@ arXiv 2022. \[[Paper](https://arxiv.org/abs/2207.00747)] \
 
 **ReAct: Synergizing Reasoning and Acting in Language Models** \
 *Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao* \
-ICLR 2023. \[[Paper](https://arxiv.org/abs/2210.03629)]\[[Github](https://github.com/ysymyth/ReAct) ⭐ 4,300 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2024-02-06] \[[Project](https://react-lm.github.io/)] \
+ICLR 2023. \[[Paper](https://arxiv.org/abs/2210.03629)]\[[Github](https://github.com/ysymyth/ReAct) ⭐ 4,340 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2024-02-06] \[[Project](https://react-lm.github.io/)] \
 6 Oct 2022
 
 **On Second Thought, Let's Not Think Step by Step! Bias and Toxicity in Zero-Shot Reasoning** \
@@ -901,7 +931,7 @@ arXiv 2022. \[[Paper](https://arxiv.org/abs/2210.03350)]\[[Github](https://githu
 
 **Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions** \
 *Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal* \
-arXiv 2023. \[[Paper](https://arxiv.org/abs/2212.10509)]\[[Github](https://github.com/StonyBrookNLP/ircot) ⭐ 288 | 🐛 13 | 🌐 Jsonnet | 📅 2024-06-12] \
+arXiv 2023. \[[Paper](https://arxiv.org/abs/2212.10509)]\[[Github](https://github.com/StonyBrookNLP/ircot) ⭐ 291 | 🐛 13 | 🌐 Jsonnet | 📅 2024-06-12] \
 20 Dec 2022
 
 ### Prompt tuning, optimization and design
@@ -950,7 +980,7 @@ EMNLP 2022. \[[Paper](https://aclanthology.org/2022.emnlp-main.259/)] \[[Github]
 
 **Automatic Chain of Thought Prompting in Large Language Models** \
 *Zhuosheng Zhang, Aston Zhang, Mu Li, Alex Smola*\
-ICLR 2023. \[[Paper](https://arxiv.org/abs/2210.03493)]\[[Github](https://github.com/amazon-science/auto-cot) ⭐ 2,055 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2024-03-13]\
+ICLR 2023. \[[Paper](https://arxiv.org/abs/2210.03493)]\[[Github](https://github.com/amazon-science/auto-cot) ⭐ 2,056 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2024-03-13]\
 7 Oct 2022
 
 **Automatic Prompt Augmentation and Selection with Chain-of-Thought from Labeled Data** \
@@ -960,7 +990,7 @@ arXiv 2023. \[[Paper](https://arxiv.org/abs/2302.12822)]\[[Github](https://githu
 
 **Large Language Models Are Human-Level Prompt Engineers** \
 *Yongchao Zhou, Andrei Ioan Muresanu, Ziwen Han, Keiran Paster, Silviu Pitis, Harris Chan, Jimmy Ba* \
-ICLR 2023. \[[Paper](https://arxiv.org/abs/2211.01910)] \[[Github](https://github.com/keirp/automatic_prompt_engineer) ⭐ 1,366 | 🐛 22 | 🌐 Python | 📅 2024-04-29] \
+ICLR 2023. \[[Paper](https://arxiv.org/abs/2211.01910)] \[[Github](https://github.com/keirp/automatic_prompt_engineer) ⭐ 1,368 | 🐛 22 | 🌐 Python | 📅 2024-04-29] \
 3 Nov 2022
 
 **Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity** \
@@ -979,29 +1009,29 @@ ICLR 2023. \[[Paper](https://arxiv.org/abs/2209.01975)]\[[Github](https://github
 
 **Learning To Retrieve Prompts for In-Context Learning** \
 *Ohad Rubin, Jonathan Herzig, Jonathan Berant* \
-NAACL-HLT 2022. \[[Paper](https://arxiv.org/abs/2112.08633)]\[[Github](https://github.com/OhadRubin/EPR) ⭐ 65 | 🐛 7 | 🌐 Python | 📅 2022-11-28] \
+NAACL-HLT 2022. \[[Paper](https://arxiv.org/abs/2112.08633)]\[[Github](https://github.com/OhadRubin/EPR) ⭐ 66 | 🐛 7 | 🌐 Python | 📅 2022-11-28] \
 16 Dec 2021
 
 ### Instruction and RLHF
 
 **LaMini-LM: A Diverse Herd of Distilled Models from Large-Scale Instructions** \
 *Minghao Wu, Abdul Waheed, Chiyu Zhang, Muhammad Abdul-Mageed, Alham Fikri Aji* \
-arXiv 2023. \[[Paper](https://arxiv.org/abs/2304.14402)]\[[Github](https://github.com/mbzuai-nlp/lamini-lm) ⭐ 820 | 🐛 6 | 📅 2023-05-06] \
+arXiv 2023. \[[Paper](https://arxiv.org/abs/2304.14402)]\[[Github](https://github.com/mbzuai-nlp/lamini-lm) ⭐ 819 | 🐛 6 | 📅 2023-05-06] \
 27 Apr 2023
 
 **Self-Refine: Iterative Refinement with Self-Feedback** \
 *Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, Sean Welleck, Bodhisattwa Prasad Majumder, Shashank Gupta, Amir Yazdanbakhsh, Peter Clark* \
-arXiv 2023. \[[Paper](https://arxiv.org/abs/2303.17651)]\[[Github](https://github.com/madaan/self-refine) ⭐ 857 | 🐛 10 | 🌐 Python | 📅 2024-10-04] \[[Website](https://selfrefine.info/)] \
+arXiv 2023. \[[Paper](https://arxiv.org/abs/2303.17651)]\[[Github](https://github.com/madaan/self-refine) ⭐ 860 | 🐛 10 | 🌐 Python | 📅 2024-10-04] \[[Website](https://selfrefine.info/)] \
 30 Mar 2023
 
 **Is Prompt All You Need? No. A Comprehensive and Broader View of Instruction Learning** \
 *Renze Lou, Kai Zhang, Wenpeng Yin* \
-arXiv 2023. \[[Paper](https://arxiv.org/abs/2303.10475)]\[[Github](https://github.com/RenzeLou/awesome-instruction-learning) ⭐ 513 | 🐛 2 | 🌐 Python | 📅 2024-04-04] \
+arXiv 2023. \[[Paper](https://arxiv.org/abs/2303.10475)]\[[Github](https://github.com/RenzeLou/awesome-instruction-learning) ⭐ 514 | 🐛 2 | 🌐 Python | 📅 2024-04-04] \
 18 Mar 2023
 
 **Self-Instruct: Aligning Language Model with Self Generated Instructions** \
 *Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, Hannaneh Hajishirzi* \
-arXiv 2022. \[[Paper](https://arxiv.org/abs/2212.10560)] \[[Github](https://github.com/yizhongw/self-instruct) ⭐ 4,618 | 🐛 13 | 🌐 Python | 📅 2023-03-27] \
+arXiv 2022. \[[Paper](https://arxiv.org/abs/2212.10560)] \[[Github](https://github.com/yizhongw/self-instruct) ⭐ 4,612 | 🐛 13 | 🌐 Python | 📅 2023-03-27] \
 20 Dec 2022
 
 **Constitutional AI: Harmlessness from AI Feedback** \
@@ -1033,7 +1063,7 @@ arXiv 2023. \[[Paper](https://arxiv.org/abs/2203.05115)] \
 
 **Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks** \
 *Wenhu Chen, Xueguang Ma, Xinyi Wang, William W. Cohen* \
-arXiv 2022. \[[Paper](https://arxiv.org/abs/2211.12588)]\[[Github](https://github.com/wenhuchen/Program-of-Thoughts) ⭐ 317 | 🐛 3 | 🌐 Python | 📅 2024-05-15]\
+arXiv 2022. \[[Paper](https://arxiv.org/abs/2211.12588)]\[[Github](https://github.com/wenhuchen/Program-of-Thoughts) ⭐ 318 | 🐛 3 | 🌐 Python | 📅 2024-05-15]\
 22 Nov 2022
 
 **PAL: Program-aided Language Models** \
@@ -1113,7 +1143,7 @@ arXiv 2022. \[[Paper](https://arxiv.org/abs/2211.03154)] \
 
 **Internal Safety Collapse in Frontier Large Language Models** \
 *Yutao Wu, Jie Zhang, Tianwei Zhang, Xingjun Ma* \
-arXiv 2026. \[[Paper](https://arxiv.org/abs/2603.23509)]\[[Github](https://github.com/wuyoscar/ISC-Bench) ⭐ 2,517 | 🐛 0 | 🌐 Python | 📅 2026-11-16] \
+arXiv 2026. \[[Paper](https://arxiv.org/abs/2603.23509)]\[[Github](https://github.com/wuyoscar/ISC-Bench) ⭐ 2,825 | 🐛 0 | 🌐 Python | 📅 2027-01-01] \
 4 Mar 2026
 
 **PEARL: Towards Permutation-Resilient LLMs** \
@@ -1121,10 +1151,20 @@ arXiv 2026. \[[Paper](https://arxiv.org/abs/2603.23509)]\[[Github](https://githu
 ICLR 2025. \[[Paper](https://openreview.net/pdf?id=txoJvjfI9w)]\[[Github](https://github.com/ChanLiang/PEARL) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2025-08-03] \
 27 Feb 2025
 
+**UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models** \
+*Huawei Lin, Yingjie Lao, Tony Geng, Tan Yu, Weijie Zhao* \
+Findings of AACL-IJCNLP 2026. \[[Paper](https://arxiv.org/abs/2502.13141)]\[[Github](https://github.com/huawei-lin/UniGuardian) ⭐ 18 | 🐛 1 | 🌐 Python | 📅 2025-07-03] \
+18 Feb 2025
+
 **Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models** \
 *Haoyu Liang, Youran Sun, Yunfeng Cai, Jun Zhu, Bo Zhang* \
 arXiv 2025. \[[Paper](https://arxiv.org/abs/2501.18280)] \
 23 Jan 2025
+
+**Adversarial Math Word Problem Generation** \
+*Roy Xie, Chengxuan Huang, Junlin Wang, Bhuwan Dhingra* \
+EMNLP 2024 Findings. \[[Paper](https://aclanthology.org/2024.findings-emnlp.292/)]\[[arXiv](https://arxiv.org/abs/2402.17916)]\[[Github](https://github.com/ruoyuxie/adversarial_mwps_generation) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2025-10-22] \
+27 Feb 2024
 
 **Adversarial Attacks on LLMs** \
 *Lilian Weng*
@@ -1138,7 +1178,7 @@ arXiv 2023. \[[Paper](https://arxiv.org/abs/2306.04528)]\[[Github](https://githu
 
 **On the Robustness of ChatGPT: An Adversarial and Out-of-distribution Perspective** \
 *Jindong Wang, Xixu Hu, Wenxin Hou, Hao Chen, Runkai Zheng, Yidong Wang, Linyi Yang, Haojun Huang, Wei Ye, Xiubo Geng, Binxin Jiao, Yue Zhang, Xing Xie* \
-arXiv 2023. \[[Paper](https://arxiv.org/abs/2302.12095)] \[[Github](https://github.com/microsoft/robustlearn) ⭐ 511 | 🐛 11 | 🌐 Python | 📅 2024-07-12] \
+arXiv 2023. \[[Paper](https://arxiv.org/abs/2302.12095)] \[[Github](https://github.com/microsoft/robustlearn) ⭐ 512 | 🐛 14 | 🌐 Python | 📅 2026-12-24] \
 22 Feb 2023
 
 **Reliability Testing for Natural Language Processing Systems** \
@@ -1157,7 +1197,7 @@ arXiv 2022. \[[Paper](https://arxiv.org/abs/2212.08037)] \
 
 **Can Large Language Models Infer Causation from Correlation?** \
 *Zhijing Jin, Jiarui Liu, Zhiheng Lyu, Spencer Poff, Mrinmaya Sachan, Rada Mihalcea, Mona Diab, Bernhard Schölkopf* \
-arXiv 2023. \[[Paper](https://arxiv.org/abs/2306.05836)] \[[Github](https://github.com/causalnlp/corr2cause) ⭐ 115 | 🐛 8 | 🌐 Python | 📅 2024-04-19] \
+arXiv 2023. \[[Paper](https://arxiv.org/abs/2306.05836)] \[[Github](https://github.com/causalnlp/corr2cause) ⭐ 115 | 🐛 9 | 🌐 Python | 📅 2024-04-19] \
 9 Jun 2023
 
 **Selection-Inference: Exploiting Large Language Models for Interpretable Logical Reasoning** \
@@ -1213,4 +1253,4 @@ arXiv 2023. [[Paper](https://arxiv.org/abs/2303.13217)] [[Github](https://github
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._

@@ -15,16 +15,15 @@
                 "description": "Examples and guides for using the OpenAI API",
                 "homepage": "https://cookbook.openai.com",
                 "id": 468576060,
-                "language": "Jupyter Notebook",
+                "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T19:19:23Z",
-                "open_issues": 380,
+                "last_commit": "2027-01-01T22:20:54Z",
+                "open_issues": 9,
                 "owner": "openai",
                 "repo": "openai-cookbook",
-                "stars": 77605,
+                "stars": 78924,
                 "topics": [
                   "chatgpt",
-                  "gpt-4",
                   "openai",
                   "openai-api"
                 ]
@@ -50,11 +49,11 @@
                 "id": 592489166,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-04-14T15:29:57Z",
-                "open_issues": 357,
+                "last_commit": "2026-12-22T01:02:54Z",
+                "open_issues": 382,
                 "owner": "openai",
                 "repo": "evals",
-                "stars": 19826,
+                "stars": 20054,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:21:21.016Z"
@@ -72,6 +71,44 @@
       "items": [
         {
           "children": [
+            {
+              "node_type": "item",
+              "title": "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews Dingjie Song, Zhiling Yan, Ziqian Zhang, Yuxuan Zhang, Lichao Sun arXiv 2026. [Paper",
+              "description": "][Github] 15 Oct 2026",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "PremiseCheck: efficient fact-checking of human and AI peer reviews",
+                "homepage": "https://openlair.github.io/premisecheck/",
+                "id": 1418498072,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-09T22:07:58Z",
+                "open_issues": 0,
+                "owner": "OpenLAIR",
+                "repo": "PremiseCheck",
+                "stars": 7,
+                "topics": [
+                  "ai-for-science",
+                  "ai-scientist",
+                  "auto-research",
+                  "autoresearch",
+                  "benchmark",
+                  "decision-models",
+                  "evaluation",
+                  "fact-checking",
+                  "jev",
+                  "jev-ai",
+                  "jev-model",
+                  "llm",
+                  "nlp",
+                  "peer-review",
+                  "rsi",
+                  "scientific-review"
+                ]
+              },
+              "first_seen": "2027-01-02T00:50:13.030Z"
+            },
             {
               "node_type": "item",
               "title": "AI data agent reliability tests AI Analyst Lab, Shane Butler Logs, prompts and synthetic data showing fresh ChatGPT and Claude Code sessions choosing different metric definitions for the same data question. GitHub 2026. [Github",
@@ -144,10 +181,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-19T07:53:20Z",
-                "open_issues": 86,
+                "open_issues": 87,
                 "owner": "AlibabaResearch",
                 "repo": "DAMO-ConvAI",
-                "stars": 1627,
+                "stars": 1630,
                 "topics": [
                   "conversational-ai",
                   "deep-learning",
@@ -169,11 +206,11 @@
                 "id": 661178361,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-18T09:53:40Z",
+                "last_commit": "2026-12-26T12:13:40Z",
                 "open_issues": 9,
                 "owner": "MLGroupJLU",
                 "repo": "LLM-eval-survey",
-                "stars": 1619,
+                "stars": 1615,
                 "topics": [
                   "benchmark",
                   "evaluation",
@@ -201,7 +238,7 @@
                 "open_issues": 15,
                 "owner": "AI-secure",
                 "repo": "DecodingTrust",
-                "stars": 321,
+                "stars": 323,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:21:21.016Z"
@@ -219,10 +256,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-04-08T18:26:44Z",
-                "open_issues": 16,
+                "open_issues": 18,
                 "owner": "Mooler0410",
                 "repo": "LLMsPracticalGuide",
-                "stars": 10217,
+                "stars": 10223,
                 "topics": [
                   "large-language-models",
                   "natural-language-processing",
@@ -248,7 +285,7 @@
                 "open_issues": 7,
                 "owner": "textflint",
                 "repo": "textflint",
-                "stars": 653,
+                "stars": 652,
                 "topics": [
                   "adversarial-samples",
                   "attack",
@@ -276,10 +313,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-01T01:33:19Z",
-                "open_issues": 133,
+                "open_issues": 160,
                 "owner": "stanford-crfm",
                 "repo": "helm",
-                "stars": 2981,
+                "stars": 3005,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:21:21.016Z"
@@ -321,7 +358,7 @@
                 "open_issues": 47,
                 "owner": "GEM-benchmark",
                 "repo": "NL-Augmenter",
-                "stars": 785,
+                "stars": 784,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:21:21.016Z"
@@ -342,7 +379,7 @@
                 "open_issues": 7,
                 "owner": "textflint",
                 "repo": "textflint",
-                "stars": 653,
+                "stars": 652,
                 "topics": [
                   "adversarial-samples",
                   "attack",
@@ -373,7 +410,7 @@
                 "open_issues": 5,
                 "owner": "robustness-gym",
                 "repo": "robustness-gym",
-                "stars": 448,
+                "stars": 449,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:21:21.016Z"
@@ -400,7 +437,7 @@
               "first_seen": "2026-08-29T02:21:21.016Z"
             }
           ],
-          "description": "In ChatGPT We Trust? Measuring and Characterizing the Reliability of ChatGPT Xinyue Shen, Zeyuan Chen, Michael Backes, Yang Zhang arXiv, 2023. [Paper] 18 Apr 2023\nPlex: Towards Reliability using Pretrained Large Model Extensions Dustin Tran, Jeremiah Liu, Michael W. Dusenberry, Du Phan, Mark Collier, Jie Ren, Kehang Han, Zi Wang, Zelda Mariet, Huiyi Hu, Neil Band, Tim G. J. Rudner, Karan Singhal, Zachary Nado, Joost van Amersfoort, Andreas Kirsch, Rodolphe Jenatton, Nithum Thain, Honglin Yuan, Kelly Buchanan, Kevin Murphy, D. Sculley, Yarin Gal, Zoubin Ghahramani, Jasper Snoek, Balaji Lakshminarayanan arXiv 2022. [Paper] 15 Jul 2022\nLanguage Models (Mostly) Know What They Know Saurav Kadavath, Tom Conerly, Amanda Askell, Tom Henighan, Dawn Drain, Ethan Perez, Nicholas Schiefer, Zac Hatfield-Dodds, Nova DasSarma, Eli Tran-Johnson, Scott Johnston, Sheer El-Showk, Andy Jones, Nelson Elhage, Tristan Hume, Anna Chen, Yuntao Bai, Sam Bowman, Stanislav Fort, Deep Ganguli, Danny Hernandez, Josh Jacobson, Jackson Kernion, Shauna Kravec, Liane Lovitt, Kamal Ndousse, Catherine Olsson, Sam Ringer, Dario Amodei, Tom Brown, Jack Clark, Nicholas Joseph, Ben Mann, Sam McCandlish, Chris Olah, Jared Kaplan arXiv 2022. [Paper] 11 Jul 2022\nAugmented Language Models: a Survey Grégoire Mialon, Roberto Dessì, Maria Lomeli, Christoforos Nalmpantis, Ram Pasunuru, Roberta Raileanu, Baptiste Rozière, Timo Schick, Jane Dwivedi-Yu, Asli Celikyilmaz, Edouard Grave, Yann LeCun, Thomas Scialom arXiv 2023. [Paper] 15 Feb 2023\nA Survey of Evaluation Metrics Used for NLG Systems Ananya B. Sai, Akash Kumar Mohankumar, Mitesh M. Khapra ACM Computing Survey, 2022. [Paper] 18 Jan 2022",
+          "description": "A Taxonomy of Epistemic Failure Modes in Large Language Models Rolando Bosch Defines seven recurring failure modes in evidence handling, confidence, and instruction following, with examples from controlled LLM experiments. Preprint 2026. [Paper] 15 Mar 2026\nIn ChatGPT We Trust? Measuring and Characterizing the Reliability of ChatGPT Xinyue Shen, Zeyuan Chen, Michael Backes, Yang Zhang arXiv, 2023. [Paper] 18 Apr 2023\nPlex: Towards Reliability using Pretrained Large Model Extensions Dustin Tran, Jeremiah Liu, Michael W. Dusenberry, Du Phan, Mark Collier, Jie Ren, Kehang Han, Zi Wang, Zelda Mariet, Huiyi Hu, Neil Band, Tim G. J. Rudner, Karan Singhal, Zachary Nado, Joost van Amersfoort, Andreas Kirsch, Rodolphe Jenatton, Nithum Thain, Honglin Yuan, Kelly Buchanan, Kevin Murphy, D. Sculley, Yarin Gal, Zoubin Ghahramani, Jasper Snoek, Balaji Lakshminarayanan arXiv 2022. [Paper] 15 Jul 2022\nLanguage Models (Mostly) Know What They Know Saurav Kadavath, Tom Conerly, Amanda Askell, Tom Henighan, Dawn Drain, Ethan Perez, Nicholas Schiefer, Zac Hatfield-Dodds, Nova DasSarma, Eli Tran-Johnson, Scott Johnston, Sheer El-Showk, Andy Jones, Nelson Elhage, Tristan Hume, Anna Chen, Yuntao Bai, Sam Bowman, Stanislav Fort, Deep Ganguli, Danny Hernandez, Josh Jacobson, Jackson Kernion, Shauna Kravec, Liane Lovitt, Kamal Ndousse, Catherine Olsson, Sam Ringer, Dario Amodei, Tom Brown, Jack Clark, Nicholas Joseph, Ben Mann, Sam McCandlish, Chris Olah, Jared Kaplan arXiv 2022. [Paper] 11 Jul 2022\nAugmented Language Models: a Survey Grégoire Mialon, Roberto Dessì, Maria Lomeli, Christoforos Nalmpantis, Ram Pasunuru, Roberta Raileanu, Baptiste Rozière, Timo Schick, Jane Dwivedi-Yu, Asli Celikyilmaz, Edouard Grave, Yann LeCun, Thomas Scialom arXiv 2023. [Paper] 15 Feb 2023\nA Survey of Evaluation Metrics Used for NLG Systems Ananya B. Sai, Akash Kumar Mohankumar, Mitesh M. Khapra ACM Computing Survey, 2022. [Paper] 18 Jan 2022",
           "node_type": "group",
           "title": "Evaluation & Survey"
         },
@@ -408,6 +445,38 @@
           "children": [
             {
               "children": [
+                {
+                  "node_type": "item",
+                  "title": "Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care Shreyas Rajesh, Kartik Sharma, Tonmoy Monsoor, Mehmet Yigit Turali, Richard Idro, Juliana Kayaga, Robert Sebunya, Tracy Tushabe Namata, Jessica Nichole Pasqua, Vwani Roychowdhury, Rajarshi Mazumder NeurIPS 2026. [Paper",
+                  "description": "] [Github] [Project] 30 Jun 2026",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Manana: Multi-Agent framework for epilepsy drug prediction - Neurips 26 Main",
+                    "homepage": "https://roychowdhuryresearch.github.io/MANANA_Project_Page/",
+                    "id": 1184073245,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-11-14T01:15:55Z",
+                    "open_issues": 0,
+                    "owner": "roychowdhuryresearch",
+                    "repo": "Manana",
+                    "stars": 4,
+                    "topics": [
+                      "clinical-decision-support",
+                      "epilepsy",
+                      "global-health",
+                      "healthcare-ai",
+                      "large-language-models",
+                      "learning-to-defer",
+                      "llm-agents",
+                      "medical-llm",
+                      "neurips-2026",
+                      "selective-prediction"
+                    ]
+                  },
+                  "first_seen": "2027-01-02T00:50:13.030Z"
+                },
                 {
                   "node_type": "item",
                   "title": "Kernel Language Entropy: Fine-grained Uncertainty Quantification for LLMs from Semantic Similarities Alexander Nikitin, Jannik Kossen, Yarin Gal, Pekka Marttinen NeurIPS 2024. [Paper",
@@ -424,7 +493,7 @@
                     "open_issues": 0,
                     "owner": "AlexanderVNikitin",
                     "repo": "kernel-language-entropy",
-                    "stars": 37,
+                    "stars": 38,
                     "topics": [
                       "hallucination-detection",
                       "large-language-models",
@@ -523,8 +592,8 @@
                     "id": 413355924,
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-10T22:14:16Z",
-                    "open_issues": 4,
+                    "last_commit": "2026-12-22T16:17:25Z",
+                    "open_issues": 3,
                     "owner": "google-deepmind",
                     "repo": "neural_testbed",
                     "stars": 192,
@@ -568,11 +637,11 @@
                     "id": 968339993,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-08T18:57:17Z",
-                    "open_issues": 26,
+                    "last_commit": "2026-12-18T19:39:42Z",
+                    "open_issues": 25,
                     "owner": "cvs-health",
                     "repo": "uqlm",
-                    "stars": 1214,
+                    "stars": 1222,
                     "topics": [
                       "ai-evaluation",
                       "ai-safety",
@@ -599,6 +668,34 @@
             },
             {
               "children": [
+                {
+                  "node_type": "item",
+                  "title": "ConfidenceBench: Evaluating Confidence Calibration in Large Language Models Matthew ffrench-Constant, Daniel Yang, Xinmeng Huang, Sanyam Kapoor EIML Workshop @ ICML 2026. [Paper",
+                  "description": "] [Code] [Leaderboard] Jul 2026",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Do LLMs know when they're wrong? Confidence calibration benchmark (Brier score), EIML @ ICML 2026. Leaderboard: confidencebench.com",
+                    "homepage": "https://confidencebench.com",
+                    "id": 1499564451,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-12-16T17:15:48Z",
+                    "open_issues": 0,
+                    "owner": "mattffc",
+                    "repo": "confidencebench",
+                    "stars": 0,
+                    "topics": [
+                      "benchmark",
+                      "brier-score",
+                      "calibration",
+                      "llm",
+                      "llm-evaluation",
+                      "uncertainty"
+                    ]
+                  },
+                  "first_seen": "2027-01-02T00:50:13.030Z"
+                },
                 {
                   "node_type": "item",
                   "title": "Fabrication on absent fields: a pre-registered six-arm document-extraction bake-off Velrim Zenodo 2026. [Article",
@@ -698,7 +795,7 @@
                     "open_issues": 4,
                     "owner": "tonyzhaozh",
                     "repo": "few-shot-learning",
-                    "stars": 360,
+                    "stars": 359,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -851,6 +948,31 @@
               "children": [
                 {
                   "node_type": "item",
+                  "title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in LLMs Germans Savcisens, Branden Fitelson, Tina Eliassi-Rad arXiv 2026. [Paper",
+                  "description": "][Github][Website] 8 Dec 2026 The Confidence-Competence Gap in Large Language Models: A Cognitive Study Aniket Kumar Singh, Suman Devkota, Bishal Lamichhane, Uttam Dhakal, Chandra Dhakal arXiv 2023. [Paper] 28 Sep 2023",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Code and analysis for the paper on probability and relevance in LLM scoring.",
+                    "homepage": null,
+                    "id": 1487676458,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-12-14T04:47:49Z",
+                    "open_issues": 0,
+                    "owner": "carlomarxdk",
+                    "repo": "argument-strength-at-scale",
+                    "stars": 0,
+                    "topics": [
+                      "large-language-models",
+                      "relevance-scoring",
+                      "veracity"
+                    ]
+                  },
+                  "first_seen": "2027-01-02T00:50:13.030Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "Conformal risk control Anastasios N Angelopoulos, Stephen Bates, Adam Fisch, Lihua Lei, Tal Schuster arXiv 2022. [Paper",
                   "description": "][Github] 4 Aug 2022",
                   "children": [],
@@ -881,7 +1003,7 @@
                   "first_seen": "2026-08-29T02:21:21.016Z"
                 }
               ],
-              "description": "The Confidence-Competence Gap in Large Language Models: A Cognitive Study Aniket Kumar Singh, Suman Devkota, Bishal Lamichhane, Uttam Dhakal, Chandra Dhakal arXiv 2023. [Paper] 28 Sep 2023\nStrength in Numbers: Estimating Confidence of Large Language Models by Prompt Agreement Gwenyth Portillo Wightman, Alexandra Delucia, Mark Dredze ACL TrustNLP Workshop 2023. [Paper] 1 Jul 2023\nWhat Are the Different Approaches for Detecting Content Generated by LLMs Such As ChatGPT? And How Do They Work and Differ? Sebastian Raschka [Link] [GPTZero] 1 Feb 2023\nDetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature Eric Mitchell, Yoonho Lee, Alexander Khazatsky, Christopher D. Manning, Chelsea Finn arXiv 2023. [Paper][Website] 26 Jan 2023\nConfident Adaptive Language Modeling Tal Schuster, Adam Fisch, Jai Gupta, Mostafa Dehghani, Dara Bahri, Vinh Q. Tran, Yi Tay, Donald Metzler NeurIPS 2022. [Paper] 25 Oct 2022",
+              "description": "Strength in Numbers: Estimating Confidence of Large Language Models by Prompt Agreement Gwenyth Portillo Wightman, Alexandra Delucia, Mark Dredze ACL TrustNLP Workshop 2023. [Paper] 1 Jul 2023\nWhat Are the Different Approaches for Detecting Content Generated by LLMs Such As ChatGPT? And How Do They Work and Differ? Sebastian Raschka [Link] [GPTZero] 1 Feb 2023\nDetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature Eric Mitchell, Yoonho Lee, Alexander Khazatsky, Christopher D. Manning, Chelsea Finn arXiv 2023. [Paper][Website] 26 Jan 2023\nConfident Adaptive Language Modeling Tal Schuster, Adam Fisch, Jai Gupta, Mostafa Dehghani, Dara Bahri, Vinh Q. Tran, Yi Tay, Donald Metzler NeurIPS 2022. [Paper] 25 Oct 2022",
               "node_type": "group",
               "title": "Confidence"
             },
@@ -949,7 +1071,7 @@
                     "open_issues": 0,
                     "owner": "bonaventuredossou",
                     "repo": "MLM_AL",
-                    "stars": 25,
+                    "stars": 26,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -1173,11 +1295,11 @@
                     "id": 692175642,
                     "language": null,
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-15T20:29:12Z",
+                    "last_commit": "2026-12-24T10:09:39Z",
                     "open_issues": 0,
                     "owner": "EdinburghNLP",
                     "repo": "awesome-hallucination-detection",
-                    "stars": 1141,
+                    "stars": 1143,
                     "topics": [
                       "hallucinations",
                       "llms",
@@ -1198,8 +1320,8 @@
                     "id": 1209673285,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-22T23:21:41Z",
-                    "open_issues": 55,
+                    "last_commit": "2026-12-30T22:28:18Z",
+                    "open_issues": 50,
                     "owner": "fathom-lab",
                     "repo": "styxx",
                     "stars": 15,
@@ -1235,7 +1357,7 @@
                     "open_issues": 0,
                     "owner": "OpenBMB",
                     "repo": "SPARK",
-                    "stars": 11,
+                    "stars": 12,
                     "topics": []
                   },
                   "first_seen": "2026-10-24T21:43:17.431Z"
@@ -1272,17 +1394,18 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "[NeurIPS 2025] ParamMute (a.k.a. PIP-KAG): suppressing knowledge-critical FFNs for faithful retrieval-augmented generation (RAG knowledge conflicts)",
+                    "description": "[NeurIPS 2025] ParamMute (a.k.a. PIP-KAG) & CoFaithfulQA benchmark: suppressing parametric knowledge FFNs for RAG faithfulness & knowledge conflicts",
                     "homepage": "https://passionate11.github.io/ParamMute-project-page/",
                     "id": 934687772,
                     "language": "Python",
-                    "license": null,
-                    "last_commit": "2026-11-19T02:35:45Z",
+                    "license": "MIT",
+                    "last_commit": "2026-12-19T08:21:16Z",
                     "open_issues": 0,
                     "owner": "OpenBMB",
                     "repo": "ParamMute",
-                    "stars": 64,
+                    "stars": 66,
                     "topics": [
+                      "benchmark",
                       "cofaithfulqa",
                       "context-faithfulness",
                       "faithfulness",
@@ -1296,9 +1419,11 @@
                       "mechanistic-interpretability",
                       "neurips2025",
                       "nlp",
+                      "parametric-knowledge",
                       "parammute",
                       "pip-kag",
                       "rag",
+                      "rag-faithfulness",
                       "retrieval-augmented-generation"
                     ]
                   },
@@ -1320,7 +1445,7 @@
                     "open_issues": 4,
                     "owner": "tianyi-lab",
                     "repo": "HallusionBench",
-                    "stars": 346,
+                    "stars": 348,
                     "topics": [
                       "benchmark",
                       "benchmarks",
@@ -1382,7 +1507,7 @@
                     "open_issues": 0,
                     "owner": "ChanLiang",
                     "repo": "CONNER",
-                    "stars": 33,
+                    "stars": 32,
                     "topics": [
                       "chatgpt",
                       "emnlp2023",
@@ -1412,7 +1537,7 @@
                     "open_issues": 5,
                     "owner": "potsawee",
                     "repo": "selfcheckgpt",
-                    "stars": 635,
+                    "stars": 633,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -1440,7 +1565,7 @@
                     "open_issues": 8,
                     "owner": "ictnlp",
                     "repo": "TruthX",
-                    "stars": 144,
+                    "stars": 143,
                     "topics": [
                       "baichuan",
                       "chatglm",
@@ -1501,7 +1626,7 @@
                     "open_issues": 22,
                     "owner": "sylinrl",
                     "repo": "TruthfulQA",
-                    "stars": 959,
+                    "stars": 962,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -1554,7 +1679,7 @@
                     "open_issues": 1,
                     "owner": "ezelikman",
                     "repo": "STaR",
-                    "stars": 238,
+                    "stars": 239,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -1596,7 +1721,7 @@
                     "open_issues": 5,
                     "owner": "ysymyth",
                     "repo": "ReAct",
-                    "stars": 4300,
+                    "stars": 4340,
                     "topics": [
                       "decision-making",
                       "large-language-models",
@@ -1707,7 +1832,7 @@
                     "open_issues": 13,
                     "owner": "StonyBrookNLP",
                     "repo": "ircot",
-                    "stars": 288,
+                    "stars": 291,
                     "topics": [
                       "chain-of-thought",
                       "large-language-models",
@@ -1720,7 +1845,7 @@
                   "first_seen": "2026-08-29T02:21:21.016Z"
                 }
               ],
-              "description": "REFINER: Reasoning Feedback on Intermediate Representations Debjit Paul, Mete Ismayilzada, Maxime Peyrard, Beatriz Borges, Antoine Bosselut, Robert West, Boi Faltings arXiv 2023. [Paper] 4 Apr 2023\nReliable Natural Language Understanding with Large Language Models and Answer Set Programming Abhiramon Rajasekharan, Yankai Zeng, Parth Padalkar, Gopal Gupta arXiv 2023. [Paper] 7 Feb 2023\nSelf-Consistency Improves Chain of Thought Reasoning in Language Models Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou ICLR 2023. [Paper] 21 Mar 2022\nChain of Thought Prompting Elicits Reasoning in Large Language Models. Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Ed Chi, Quoc Le, Denny ZhouarXiv 2022. [Paper] 28 Jan 2022\nRationale-Augmented Ensembles in Language Models Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Denny ZhouarXiv 2022. [Paper] 2 Jul 2022\nOn Second Thought, Let's Not Think Step by Step! Bias and Toxicity in Zero-Shot Reasoning Omar Shaikh, Hongxin Zhang, William Held, Michael Bernstein, Diyi Yang arXiv 2022. [Paper] 15 Dec 2022\nMathPrompter: Mathematical Reasoning using Large Language Models Shima Imani, Liang Du, Harsh Shrivastava arXiv 2023. [Paper] 4 Mar 2023",
+              "description": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review Zihan Chen, Di Mu arXiv 2026. [Paper] 20 Dec 2026\nREFINER: Reasoning Feedback on Intermediate Representations Debjit Paul, Mete Ismayilzada, Maxime Peyrard, Beatriz Borges, Antoine Bosselut, Robert West, Boi Faltings arXiv 2023. [Paper] 4 Apr 2023\nReliable Natural Language Understanding with Large Language Models and Answer Set Programming Abhiramon Rajasekharan, Yankai Zeng, Parth Padalkar, Gopal Gupta arXiv 2023. [Paper] 7 Feb 2023\nSelf-Consistency Improves Chain of Thought Reasoning in Language Models Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou ICLR 2023. [Paper] 21 Mar 2022\nChain of Thought Prompting Elicits Reasoning in Large Language Models. Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Ed Chi, Quoc Le, Denny ZhouarXiv 2022. [Paper] 28 Jan 2022\nRationale-Augmented Ensembles in Language Models Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Denny ZhouarXiv 2022. [Paper] 2 Jul 2022\nOn Second Thought, Let's Not Think Step by Step! Bias and Toxicity in Zero-Shot Reasoning Omar Shaikh, Hongxin Zhang, William Held, Michael Bernstein, Diyi Yang arXiv 2022. [Paper] 15 Dec 2022\nMathPrompter: Mathematical Reasoning using Large Language Models Shima Imani, Liang Du, Harsh Shrivastava arXiv 2023. [Paper] 4 Mar 2023",
               "node_type": "group",
               "title": "Reasoning"
             },
@@ -1889,7 +2014,7 @@
                     "open_issues": 11,
                     "owner": "amazon-science",
                     "repo": "auto-cot",
-                    "stars": 2055,
+                    "stars": 2056,
                     "topics": [
                       "chain-of-thought",
                       "gpt-3",
@@ -1939,7 +2064,7 @@
                     "open_issues": 22,
                     "owner": "keirp",
                     "repo": "automatic_prompt_engineer",
-                    "stars": 1366,
+                    "stars": 1368,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -2009,7 +2134,7 @@
                     "open_issues": 7,
                     "owner": "OhadRubin",
                     "repo": "EPR",
-                    "stars": 65,
+                    "stars": 66,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -2037,7 +2162,7 @@
                     "open_issues": 6,
                     "owner": "mbzuai-nlp",
                     "repo": "LaMini-LM",
-                    "stars": 820,
+                    "stars": 819,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -2058,7 +2183,7 @@
                     "open_issues": 10,
                     "owner": "madaan",
                     "repo": "self-refine",
-                    "stars": 857,
+                    "stars": 860,
                     "topics": [
                       "chatgpt",
                       "few-shot-learning",
@@ -2090,7 +2215,7 @@
                     "open_issues": 2,
                     "owner": "RenzeLou",
                     "repo": "awesome-instruction-learning",
-                    "stars": 513,
+                    "stars": 514,
                     "topics": [
                       "awesome-list",
                       "datasets",
@@ -2123,7 +2248,7 @@
                     "open_issues": 13,
                     "owner": "yizhongw",
                     "repo": "self-instruct",
-                    "stars": 4618,
+                    "stars": 4612,
                     "topics": [
                       "general-purpose-model",
                       "instruction-tuning",
@@ -2202,7 +2327,7 @@
                     "open_issues": 3,
                     "owner": "TIGER-AI-Lab",
                     "repo": "Program-of-Thoughts",
-                    "stars": 317,
+                    "stars": 318,
                     "topics": [
                       "llm",
                       "program",
@@ -2317,11 +2442,11 @@
                     "id": 1170037043,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-16T02:27:30Z",
+                    "last_commit": "2027-01-01T17:34:00Z",
                     "open_issues": 0,
                     "owner": "wuyoscar",
                     "repo": "Internal-Safety-Collapse",
-                    "stars": 2517,
+                    "stars": 2825,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -2355,6 +2480,48 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models Huawei Lin, Yingjie Lao, Tony Geng, Tan Yu, Weijie Zhao Findings of AACL-IJCNLP 2026. [Paper",
+                  "description": "][Github] 18 Feb 2025",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "The implementation for paper \"UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models\".",
+                    "homepage": null,
+                    "id": 933490486,
+                    "language": "Python",
+                    "license": null,
+                    "last_commit": "2025-07-03T03:09:39Z",
+                    "open_issues": 1,
+                    "owner": "huawei-lin",
+                    "repo": "UniGuardian",
+                    "stars": 18,
+                    "topics": []
+                  },
+                  "first_seen": "2027-01-02T00:50:13.030Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Adversarial Math Word Problem Generation Roy Xie, Chengxuan Huang, Junlin Wang, Bhuwan Dhingra EMNLP 2024 Findings. [Paper",
+                  "description": "][arXiv][Github] 27 Feb 2024",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "[EMNLP 24] Adversarial Math Word Problem Generation https://arxiv.org/abs/2402.17916",
+                    "homepage": "https://arxiv.org/abs/2402.17916",
+                    "id": 762078175,
+                    "language": "Python",
+                    "license": "Apache-2.0",
+                    "last_commit": "2025-10-22T04:53:43Z",
+                    "open_issues": 0,
+                    "owner": "ruoyuxie",
+                    "repo": "adversarial_mwps_generation",
+                    "stars": 7,
+                    "topics": []
+                  },
+                  "first_seen": "2027-01-02T00:50:13.030Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "On the Robustness of ChatGPT: An Adversarial and Out-of-distribution Perspective Jindong Wang, Xixu Hu, Wenxin Hou, Hao Chen, Runkai Zheng, Yidong Wang, Linyi Yang, Haojun Huang, Wei Ye, Xiubo Geng, Binxin Jiao, Yue Zhang, Xing Xie arXiv 2023. [Paper",
                   "description": "] [Github] 22 Feb 2023",
                   "children": [],
@@ -2365,11 +2532,11 @@
                     "id": 554730813,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2024-07-12T10:53:01Z",
-                    "open_issues": 11,
+                    "last_commit": "2026-12-24T00:24:16Z",
+                    "open_issues": 14,
                     "owner": "microsoft",
                     "repo": "robustlearn",
-                    "stars": 511,
+                    "stars": 512,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T02:21:21.016Z"
@@ -2394,7 +2561,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2024-04-19T01:48:21Z",
-                    "open_issues": 8,
+                    "open_issues": 9,
                     "owner": "causalNLP",
                     "repo": "corr2cause",
                     "stars": 115,
@@ -2417,7 +2584,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T15:42:06.791Z",
+    "last_updated": "2027-01-02T00:50:13.030Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome-LLM-Robustness: a curated list of Uncertainty, Reliability and Robustness in Large Language Models",
@@ -2425,11 +2592,11 @@
       "id": 616324616,
       "language": null,
       "license": "MIT",
-      "last_commit": "2026-11-07T05:00:25Z",
-      "open_issues": 6,
+      "last_commit": "2026-12-26T05:57:18Z",
+      "open_issues": 7,
       "owner": "jxzhangjhu",
       "repo": "Awesome-LLM-Uncertainty-Reliability-Robustness",
-      "stars": 841,
+      "stars": 843,
       "topics": [
         "awesome-list",
         "calibration",
@@ -2450,7 +2617,7 @@
         "uncertainty-quantification"
       ]
     },
-    "original_repository_sha": "3889f6ba933f56a1fa61029996ff37fa21b93234",
+    "original_repository_sha": "be4f22bf978e571f8cb917f545e80fcd62bb7686",
     "enhanced_repository": "enhansome/enhansome-Awesome-LLM-Uncertainty-Reliability-Robustness",
     "enhanced_repository_description": null,
     "title": "Awesome-LLM-Uncertainty-Reliability-Robustness with stars"
